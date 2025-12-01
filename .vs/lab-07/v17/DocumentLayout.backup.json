@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asdf\\Desktop\\University-3rd-s\\DSA-practice\\lab_07\\lab-07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83A31C8A-F192-4C97-A29B-BE4549A5AD95}|lab-07.vcxproj|C:\\Users\\asdf\\Desktop\\University-3rd-s\\DSA-practice\\lab_07\\lab-07\\lab-07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{83A31C8A-F192-4C97-A29B-BE4549A5AD95}|lab-07.vcxproj|solutionrelative:lab-07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab-07.cpp",
+              "DocumentMoniker": "C:\\Users\\asdf\\Desktop\\University-3rd-s\\DSA-practice\\lab_07\\lab-07\\lab-07.cpp",
+              "RelativeDocumentMoniker": "lab-07.cpp",
+              "ToolTip": "C:\\Users\\asdf\\Desktop\\University-3rd-s\\DSA-practice\\lab_07\\lab-07\\lab-07.cpp*",
+              "RelativeToolTip": "lab-07.cpp*",
+              "ViewState": "AgIAALgAAABA/////38pwMkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T05:35:01.863Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
